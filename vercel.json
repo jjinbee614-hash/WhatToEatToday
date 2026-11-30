@@ -41,6 +41,10 @@
   ],
   "rewrites": [
     {
+      "source": "/lookmood/looks/046",
+      "destination": "/lookmood/looks/046/index.html"
+    },
+    {
       "source": "/lookmood/looks/044",
       "destination": "/lookmood/looks/044/index.html"
     },
