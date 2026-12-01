@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T23:56:50.332Z",
+  "updatedAt": "2026-11-30T23:59:22.362Z",
   "products": {
     "001:glasses": {
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6806230",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:56:50.341Z",
+      "checkedAt": "2026-11-30T23:59:22.388Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -14,7 +14,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6322597",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:56:57.001Z",
+      "checkedAt": "2026-11-30T23:59:29.104Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -23,7 +23,7 @@
       "source": "coupang",
       "url": "https://link.coupang.com/a/hEgltipu20",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:57:03.540Z",
+      "checkedAt": "2026-11-30T23:59:35.638Z",
       "amount": null,
       "status": "unavailable",
       "reason": "same_option_not_found"
@@ -32,7 +32,7 @@
       "source": "coupang",
       "url": "https://link.coupang.com/a/hEgltoqKOa",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:57:10.349Z",
+      "checkedAt": "2026-11-30T23:59:42.458Z",
       "amount": null,
       "status": "unavailable",
       "reason": "same_option_not_found"
@@ -41,7 +41,7 @@
       "source": "coupang",
       "url": "https://link.coupang.com/a/hEgltvOkbQ",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:57:17.081Z",
+      "checkedAt": "2026-11-30T23:59:49.143Z",
       "amount": 38100,
       "status": "confirmed"
     },
@@ -49,7 +49,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6450019",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:57:23.795Z",
+      "checkedAt": "2026-11-30T23:59:55.899Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -58,7 +58,7 @@
       "source": "coupang",
       "url": "https://link.coupang.com/a/hEgltFzrno",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:57:30.335Z",
+      "checkedAt": "2026-12-01T00:00:02.442Z",
       "amount": 114100,
       "status": "confirmed"
     },
@@ -66,7 +66,7 @@
       "source": "coupang",
       "url": "https://link.coupang.com/a/hFIXqX77xk",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:57:37.039Z",
+      "checkedAt": "2026-12-01T00:00:09.199Z",
       "amount": null,
       "status": "unavailable",
       "reason": "same_option_not_found"
@@ -75,7 +75,7 @@
       "source": "coupang",
       "url": "https://link.coupang.com/a/hFIXq45ZUy",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:57:43.695Z",
+      "checkedAt": "2026-12-01T00:00:15.894Z",
       "amount": null,
       "status": "unavailable",
       "reason": "same_option_not_found"
@@ -84,7 +84,7 @@
       "source": "coupang",
       "url": "https://link.coupang.com/a/hFIXs5qVe8",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:57:50.463Z",
+      "checkedAt": "2026-12-01T00:00:22.674Z",
       "amount": null,
       "status": "unavailable",
       "reason": "same_option_not_found"
@@ -93,7 +93,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4662864",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:57:57.132Z",
+      "checkedAt": "2026-12-01T00:00:29.383Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -102,7 +102,7 @@
       "source": "coupang",
       "url": "https://link.coupang.com/a/hFIXtbLfLU",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:58:03.681Z",
+      "checkedAt": "2026-12-01T00:00:35.917Z",
       "amount": null,
       "status": "unavailable",
       "reason": "same_option_not_found"
@@ -111,7 +111,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4996201",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:58:10.345Z",
+      "checkedAt": "2026-12-01T00:00:42.637Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -120,7 +120,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5256437",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:58:16.890Z",
+      "checkedAt": "2026-12-01T00:00:49.176Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -129,7 +129,7 @@
       "source": "coupang",
       "url": "https://link.coupang.com/a/hHnRCVLWlo",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:58:23.425Z",
+      "checkedAt": "2026-12-01T00:00:55.716Z",
       "amount": null,
       "status": "unavailable",
       "reason": "same_option_not_found"
@@ -138,7 +138,7 @@
       "source": "coupang",
       "url": "https://link.coupang.com/a/hHnRC1yHQa",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:58:31.652Z",
+      "checkedAt": "2026-12-01T00:01:02.484Z",
       "amount": null,
       "status": "unavailable",
       "reason": "same_option_not_found"
@@ -147,7 +147,7 @@
       "source": "coupang",
       "url": "https://link.coupang.com/a/hHnRC6DyP6",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:58:38.331Z",
+      "checkedAt": "2026-12-01T00:01:09.153Z",
       "amount": 189800,
       "status": "confirmed"
     },
@@ -155,7 +155,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7010742",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:58:44.980Z",
+      "checkedAt": "2026-12-01T00:01:15.813Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -164,7 +164,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6607588",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:58:51.527Z",
+      "checkedAt": "2026-12-01T00:01:22.361Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -173,7 +173,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5439129",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:58:58.102Z",
+      "checkedAt": "2026-12-01T00:01:28.921Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -182,7 +182,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7103167",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:59:04.632Z",
+      "checkedAt": "2026-12-01T00:01:35.456Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -191,7 +191,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7036807",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:59:11.158Z",
+      "checkedAt": "2026-12-01T00:01:41.999Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -200,7 +200,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6652081",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:59:17.693Z",
+      "checkedAt": "2026-12-01T00:01:48.538Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -209,7 +209,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7097818",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:59:24.234Z",
+      "checkedAt": "2026-12-01T00:01:55.070Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -218,7 +218,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6032708",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:59:30.780Z",
+      "checkedAt": "2026-12-01T00:02:01.605Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -227,7 +227,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6605356",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:59:37.320Z",
+      "checkedAt": "2026-12-01T00:02:08.132Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -236,7 +236,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5426529",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:59:43.845Z",
+      "checkedAt": "2026-12-01T00:02:14.720Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -245,7 +245,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/2236682",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:59:50.414Z",
+      "checkedAt": "2026-12-01T00:02:21.250Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -254,7 +254,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6033998",
       "currency": "KRW",
-      "checkedAt": "2026-11-29T23:59:56.945Z",
+      "checkedAt": "2026-12-01T00:02:27.783Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -263,7 +263,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6622351",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:00:03.484Z",
+      "checkedAt": "2026-12-01T00:02:34.329Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -272,7 +272,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6835375",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:00:10.010Z",
+      "checkedAt": "2026-12-01T00:02:40.875Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -281,7 +281,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5626704",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:00:16.553Z",
+      "checkedAt": "2026-12-01T00:02:47.416Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -290,7 +290,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5164968",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:00:23.125Z",
+      "checkedAt": "2026-12-01T00:02:53.957Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -299,7 +299,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4765581",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:00:29.657Z",
+      "checkedAt": "2026-12-01T00:03:00.491Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -308,7 +308,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5892071",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:00:36.188Z",
+      "checkedAt": "2026-12-01T00:03:07.032Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -317,7 +317,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7046215",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:00:42.751Z",
+      "checkedAt": "2026-12-01T00:03:13.573Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -326,7 +326,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5162178",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:00:49.311Z",
+      "checkedAt": "2026-12-01T00:03:20.107Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -335,7 +335,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6595037",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:00:55.858Z",
+      "checkedAt": "2026-12-01T00:03:26.666Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -344,7 +344,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6716758",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:01:02.398Z",
+      "checkedAt": "2026-12-01T00:03:36.361Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -353,7 +353,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4270711",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:01:09.010Z",
+      "checkedAt": "2026-12-01T00:03:42.901Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -362,7 +362,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7011762",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:01:15.536Z",
+      "checkedAt": "2026-12-01T00:03:49.477Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -371,7 +371,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7010709",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:01:22.082Z",
+      "checkedAt": "2026-12-01T00:03:56.013Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -380,7 +380,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7108460",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:01:28.623Z",
+      "checkedAt": "2026-12-01T00:04:02.551Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -389,7 +389,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5544155",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:01:35.160Z",
+      "checkedAt": "2026-12-01T00:04:09.092Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -398,7 +398,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5952555",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:01:41.708Z",
+      "checkedAt": "2026-12-01T00:04:15.617Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -407,7 +407,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4402750",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:01:48.236Z",
+      "checkedAt": "2026-12-01T00:04:22.153Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -416,7 +416,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6417746",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:01:54.767Z",
+      "checkedAt": "2026-12-01T00:04:28.689Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -425,7 +425,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7049297",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:02:01.311Z",
+      "checkedAt": "2026-12-01T00:04:35.232Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -434,7 +434,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6366416",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:02:07.852Z",
+      "checkedAt": "2026-12-01T00:04:41.777Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -443,7 +443,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6034189",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:02:14.394Z",
+      "checkedAt": "2026-12-01T00:04:48.351Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -452,7 +452,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6983075",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:02:20.939Z",
+      "checkedAt": "2026-12-01T00:04:54.901Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -461,7 +461,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7195082",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:02:27.478Z",
+      "checkedAt": "2026-12-01T00:05:01.447Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -470,7 +470,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7068304",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:02:34.014Z",
+      "checkedAt": "2026-12-01T00:05:07.979Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -479,7 +479,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7067305",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:02:40.548Z",
+      "checkedAt": "2026-12-01T00:05:14.507Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -488,7 +488,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6769639",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:02:47.089Z",
+      "checkedAt": "2026-12-01T00:05:21.048Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -497,7 +497,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6888759",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:02:53.617Z",
+      "checkedAt": "2026-12-01T00:05:27.592Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -506,7 +506,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3323596",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:03:00.156Z",
+      "checkedAt": "2026-12-01T00:05:34.136Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -515,7 +515,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6341375",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:03:06.692Z",
+      "checkedAt": "2026-12-01T00:05:40.684Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -524,7 +524,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7288400",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:03:13.227Z",
+      "checkedAt": "2026-12-01T00:05:47.221Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -533,7 +533,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7290761",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:03:19.758Z",
+      "checkedAt": "2026-12-01T00:05:53.759Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -542,7 +542,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5385604",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:03:26.289Z",
+      "checkedAt": "2026-12-01T00:06:00.576Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -551,7 +551,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7239313",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:03:32.838Z",
+      "checkedAt": "2026-12-01T00:06:07.105Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -560,7 +560,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7101290",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:03:39.375Z",
+      "checkedAt": "2026-12-01T00:06:13.664Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -569,7 +569,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7239325",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:03:45.917Z",
+      "checkedAt": "2026-12-01T00:06:20.206Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -578,7 +578,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7235987",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:03:52.458Z",
+      "checkedAt": "2026-12-01T00:06:26.755Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -587,7 +587,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7103352",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:03:59.057Z",
+      "checkedAt": "2026-12-01T00:06:33.302Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -596,7 +596,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6832449",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:04:05.593Z",
+      "checkedAt": "2026-12-01T00:06:39.838Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -605,7 +605,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7232256",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:04:12.135Z",
+      "checkedAt": "2026-12-01T00:06:46.370Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -614,7 +614,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6376258",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:04:18.691Z",
+      "checkedAt": "2026-12-01T00:06:52.907Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -623,7 +623,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7160580",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:04:25.482Z",
+      "checkedAt": "2026-12-01T00:06:59.448Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -632,7 +632,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6938938",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:04:32.012Z",
+      "checkedAt": "2026-12-01T00:07:05.987Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -641,7 +641,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7237433",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:04:38.541Z",
+      "checkedAt": "2026-12-01T00:07:12.525Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -650,7 +650,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6595055",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:04:45.068Z",
+      "checkedAt": "2026-12-01T00:07:19.089Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -659,7 +659,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5929820",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:04:51.687Z",
+      "checkedAt": "2026-12-01T00:07:25.638Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -668,7 +668,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7242053",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:04:58.234Z",
+      "checkedAt": "2026-12-01T00:07:32.171Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -677,7 +677,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6605357",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:05:04.769Z",
+      "checkedAt": "2026-12-01T00:07:38.709Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -686,7 +686,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6917690",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:05:11.312Z",
+      "checkedAt": "2026-12-01T00:07:45.242Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -695,7 +695,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7099021",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:05:17.847Z",
+      "checkedAt": "2026-12-01T00:07:51.791Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -704,7 +704,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6178496",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:05:24.387Z",
+      "checkedAt": "2026-12-01T00:07:58.337Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -713,7 +713,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6970058",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:05:30.955Z",
+      "checkedAt": "2026-12-01T00:08:04.960Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -722,7 +722,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7196337",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:05:37.492Z",
+      "checkedAt": "2026-12-01T00:08:11.504Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -731,7 +731,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4874829",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:05:44.017Z",
+      "checkedAt": "2026-12-01T00:08:18.048Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -740,7 +740,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6482959",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:05:50.571Z",
+      "checkedAt": "2026-12-01T00:08:24.596Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -749,7 +749,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5666183",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:05:57.116Z",
+      "checkedAt": "2026-12-01T00:08:31.134Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -758,7 +758,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7160531",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:06:03.647Z",
+      "checkedAt": "2026-12-01T00:08:37.662Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -767,7 +767,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6770997",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:06:10.179Z",
+      "checkedAt": "2026-12-01T00:08:44.223Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -776,7 +776,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7105606",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:06:16.709Z",
+      "checkedAt": "2026-12-01T00:08:50.760Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -785,7 +785,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6637500",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:06:23.246Z",
+      "checkedAt": "2026-12-01T00:08:57.308Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -794,7 +794,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5488470",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:06:29.775Z",
+      "checkedAt": "2026-12-01T00:09:03.874Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -803,7 +803,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7018794",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:06:36.312Z",
+      "checkedAt": "2026-12-01T00:09:10.413Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -812,7 +812,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7011222",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:06:42.850Z",
+      "checkedAt": "2026-12-01T00:09:16.942Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -821,7 +821,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6997848",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:06:49.402Z",
+      "checkedAt": "2026-12-01T00:09:23.485Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -830,7 +830,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7060502",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:06:55.941Z",
+      "checkedAt": "2026-12-01T00:09:30.035Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -839,7 +839,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7067190",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:07:02.475Z",
+      "checkedAt": "2026-12-01T00:09:36.625Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -848,7 +848,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7186134",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:07:09.020Z",
+      "checkedAt": "2026-12-01T00:09:43.161Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -857,7 +857,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7271926",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:07:15.558Z",
+      "checkedAt": "2026-12-01T00:09:49.691Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -866,7 +866,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7342807",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:07:22.092Z",
+      "checkedAt": "2026-12-01T00:09:56.242Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -875,7 +875,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4554862",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:07:28.625Z",
+      "checkedAt": "2026-12-01T00:10:02.772Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -884,7 +884,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7105604",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:07:35.155Z",
+      "checkedAt": "2026-12-01T00:10:09.320Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -893,7 +893,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5579788",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:07:41.705Z",
+      "checkedAt": "2026-12-01T00:10:15.856Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -902,7 +902,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7105607",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:07:48.241Z",
+      "checkedAt": "2026-12-01T00:10:22.401Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -911,7 +911,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6317399",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:07:54.773Z",
+      "checkedAt": "2026-12-01T00:10:28.937Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -920,7 +920,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5263000",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:08:01.299Z",
+      "checkedAt": "2026-12-01T00:10:35.464Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -929,7 +929,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5197413",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:08:07.832Z",
+      "checkedAt": "2026-12-01T00:10:41.991Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -938,7 +938,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6819740",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:08:14.447Z",
+      "checkedAt": "2026-12-01T00:10:48.529Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -947,7 +947,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5407758",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:08:20.990Z",
+      "checkedAt": "2026-12-01T00:10:55.060Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -956,7 +956,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7218873",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:08:27.530Z",
+      "checkedAt": "2026-12-01T00:11:01.602Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -965,7 +965,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7160850",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:08:34.064Z",
+      "checkedAt": "2026-12-01T00:11:08.135Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -974,7 +974,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7204276",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:08:40.595Z",
+      "checkedAt": "2026-12-01T00:11:14.683Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -983,7 +983,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6030895",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:08:47.125Z",
+      "checkedAt": "2026-12-01T00:11:21.221Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -992,7 +992,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4475110",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:08:53.664Z",
+      "checkedAt": "2026-12-01T00:11:27.767Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1001,7 +1001,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7171003",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:09:00.206Z",
+      "checkedAt": "2026-12-01T00:11:34.304Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1010,7 +1010,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3323598",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:09:06.752Z",
+      "checkedAt": "2026-12-01T00:11:40.850Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1019,7 +1019,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5721313",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:09:13.288Z",
+      "checkedAt": "2026-12-01T00:11:47.390Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1028,7 +1028,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3808011",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:09:19.876Z",
+      "checkedAt": "2026-12-01T00:11:53.938Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1037,7 +1037,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5292443",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:09:26.417Z",
+      "checkedAt": "2026-12-01T00:12:00.472Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1046,7 +1046,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5725445",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:09:32.953Z",
+      "checkedAt": "2026-12-01T00:12:07.060Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1055,7 +1055,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7140422",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:09:39.483Z",
+      "checkedAt": "2026-12-01T00:12:13.596Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1064,7 +1064,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/2611718",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:09:46.020Z",
+      "checkedAt": "2026-12-01T00:12:20.141Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1073,7 +1073,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7241526",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:09:52.566Z",
+      "checkedAt": "2026-12-01T00:12:26.691Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1082,7 +1082,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6341391",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:09:59.099Z",
+      "checkedAt": "2026-12-01T00:12:33.230Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1091,7 +1091,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5469586",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:10:05.635Z",
+      "checkedAt": "2026-12-01T00:12:39.764Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1100,7 +1100,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6390912",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:10:12.171Z",
+      "checkedAt": "2026-12-01T00:12:46.296Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1109,7 +1109,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6746549",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:10:18.711Z",
+      "checkedAt": "2026-12-01T00:12:52.948Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1118,7 +1118,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7033908",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:10:25.239Z",
+      "checkedAt": "2026-12-01T00:12:59.485Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1127,7 +1127,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6739642",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:10:31.775Z",
+      "checkedAt": "2026-12-01T00:13:06.030Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1136,7 +1136,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7200248",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:10:38.322Z",
+      "checkedAt": "2026-12-01T00:13:12.574Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1145,7 +1145,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7048818",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:10:44.863Z",
+      "checkedAt": "2026-12-01T00:13:19.118Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1154,7 +1154,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5866732",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:10:51.404Z",
+      "checkedAt": "2026-12-01T00:13:25.652Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1163,7 +1163,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7074586",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:10:57.937Z",
+      "checkedAt": "2026-12-01T00:13:32.186Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1172,7 +1172,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5327768",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:11:04.489Z",
+      "checkedAt": "2026-12-01T00:13:38.729Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1181,7 +1181,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6450038",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:11:11.024Z",
+      "checkedAt": "2026-12-01T00:13:45.279Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1190,7 +1190,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7111631",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:11:17.564Z",
+      "checkedAt": "2026-12-01T00:13:51.813Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1199,7 +1199,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7159260",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:11:24.110Z",
+      "checkedAt": "2026-12-01T00:13:58.349Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1208,7 +1208,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6218591",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:11:30.645Z",
+      "checkedAt": "2026-12-01T00:14:04.924Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1217,7 +1217,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6218533",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:11:37.213Z",
+      "checkedAt": "2026-12-01T00:14:11.463Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1226,7 +1226,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6716192",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:11:43.762Z",
+      "checkedAt": "2026-12-01T00:14:18.008Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1235,7 +1235,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7192657",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:11:50.362Z",
+      "checkedAt": "2026-12-01T00:14:24.554Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1244,7 +1244,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7361712",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:11:56.898Z",
+      "checkedAt": "2026-12-01T00:14:31.080Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1253,7 +1253,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7467199",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:12:03.426Z",
+      "checkedAt": "2026-12-01T00:14:37.713Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1262,7 +1262,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7391477",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:12:09.954Z",
+      "checkedAt": "2026-12-01T00:14:44.253Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1271,7 +1271,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7216088",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:12:16.498Z",
+      "checkedAt": "2026-12-01T00:14:50.798Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1280,7 +1280,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7219997",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:12:23.040Z",
+      "checkedAt": "2026-12-01T00:14:57.327Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1289,7 +1289,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3758437",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:12:29.577Z",
+      "checkedAt": "2026-12-01T00:15:03.873Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1298,7 +1298,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4972610",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:12:36.119Z",
+      "checkedAt": "2026-12-01T00:15:10.413Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1307,7 +1307,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7173809",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:12:42.651Z",
+      "checkedAt": "2026-12-01T00:15:16.953Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1316,7 +1316,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7109400",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:12:49.189Z",
+      "checkedAt": "2026-12-01T00:15:23.493Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1325,7 +1325,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7308882",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:12:55.731Z",
+      "checkedAt": "2026-12-01T00:15:30.027Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1334,7 +1334,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6704436",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:13:02.276Z",
+      "checkedAt": "2026-12-01T00:15:36.561Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1343,7 +1343,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6755311",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:13:08.832Z",
+      "checkedAt": "2026-12-01T00:15:43.103Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1352,7 +1352,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7314238",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:13:15.372Z",
+      "checkedAt": "2026-12-01T00:15:49.641Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1361,7 +1361,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/2430278",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:13:21.939Z",
+      "checkedAt": "2026-12-01T00:15:56.173Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1370,7 +1370,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6996189",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:13:28.493Z",
+      "checkedAt": "2026-12-01T00:16:02.708Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1379,7 +1379,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7217540",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:13:35.040Z",
+      "checkedAt": "2026-12-01T00:16:09.245Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1388,7 +1388,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7337701",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:13:41.582Z",
+      "checkedAt": "2026-12-01T00:16:15.794Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1397,7 +1397,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7068781",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:13:48.114Z",
+      "checkedAt": "2026-12-01T00:16:22.337Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1406,7 +1406,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7219091",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:13:54.645Z",
+      "checkedAt": "2026-12-01T00:16:28.941Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1415,7 +1415,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7418886",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:14:01.178Z",
+      "checkedAt": "2026-12-01T00:16:35.510Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1424,7 +1424,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6930971",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:14:07.726Z",
+      "checkedAt": "2026-12-01T00:16:42.140Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1433,7 +1433,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7228318",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:14:14.267Z",
+      "checkedAt": "2026-12-01T00:16:48.743Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1442,7 +1442,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7429373",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:14:20.822Z",
+      "checkedAt": "2026-12-01T00:16:55.289Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1451,7 +1451,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7365705",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:14:27.361Z",
+      "checkedAt": "2026-12-01T00:17:01.820Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1460,7 +1460,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7159204",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:14:33.889Z",
+      "checkedAt": "2026-12-01T00:17:08.361Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1469,7 +1469,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5916067",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:14:40.417Z",
+      "checkedAt": "2026-12-01T00:17:14.897Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1478,7 +1478,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5874490",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:14:46.942Z",
+      "checkedAt": "2026-12-01T00:17:21.440Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1487,7 +1487,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6369521",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:14:53.486Z",
+      "checkedAt": "2026-12-01T00:17:28.071Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1496,7 +1496,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5631772",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:15:00.046Z",
+      "checkedAt": "2026-12-01T00:17:34.603Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1505,7 +1505,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5655985",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:15:06.588Z",
+      "checkedAt": "2026-12-01T00:17:41.145Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1514,7 +1514,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6819711",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:15:13.125Z",
+      "checkedAt": "2026-12-01T00:17:47.686Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1523,7 +1523,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5591726",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:15:19.662Z",
+      "checkedAt": "2026-12-01T00:17:54.230Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1532,7 +1532,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7336037",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:15:26.205Z",
+      "checkedAt": "2026-12-01T00:18:00.802Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1541,7 +1541,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5586156",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:15:32.733Z",
+      "checkedAt": "2026-12-01T00:18:07.342Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1550,7 +1550,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7425873",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:15:39.283Z",
+      "checkedAt": "2026-12-01T00:18:13.892Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1559,7 +1559,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7359239",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:15:45.818Z",
+      "checkedAt": "2026-12-01T00:18:20.418Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1568,7 +1568,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7092996",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:15:52.357Z",
+      "checkedAt": "2026-12-01T00:18:26.959Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1577,7 +1577,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6140407",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:15:58.886Z",
+      "checkedAt": "2026-12-01T00:18:33.503Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1586,7 +1586,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7165132",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:16:05.443Z",
+      "checkedAt": "2026-12-01T00:18:40.031Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1595,7 +1595,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7097203",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:16:11.982Z",
+      "checkedAt": "2026-12-01T00:18:46.575Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1604,7 +1604,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5244822",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:16:18.515Z",
+      "checkedAt": "2026-12-01T00:18:53.116Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1613,7 +1613,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7119511",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:16:25.132Z",
+      "checkedAt": "2026-12-01T00:18:59.657Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1622,7 +1622,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6479370",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:16:35.215Z",
+      "checkedAt": "2026-12-01T00:19:06.199Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1631,7 +1631,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7068305",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:16:41.960Z",
+      "checkedAt": "2026-12-01T00:19:12.806Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1640,7 +1640,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5329272",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:16:49.450Z",
+      "checkedAt": "2026-12-01T00:19:19.414Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1649,7 +1649,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6738383",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:16:56.000Z",
+      "checkedAt": "2026-12-01T00:19:26.025Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1658,7 +1658,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7455700",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:17:02.541Z",
+      "checkedAt": "2026-12-01T00:19:32.576Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1667,7 +1667,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6764761",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:17:09.078Z",
+      "checkedAt": "2026-12-01T00:19:39.114Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1676,7 +1676,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3445169",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:17:15.682Z",
+      "checkedAt": "2026-12-01T00:19:45.658Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1685,7 +1685,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7051997",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:17:22.218Z",
+      "checkedAt": "2026-12-01T00:19:52.196Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1694,7 +1694,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6098215",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:17:28.745Z",
+      "checkedAt": "2026-12-01T00:19:58.763Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1703,7 +1703,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7383811",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:17:35.281Z",
+      "checkedAt": "2026-12-01T00:20:05.372Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1712,7 +1712,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7160642",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:17:41.812Z",
+      "checkedAt": "2026-12-01T00:20:11.926Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1721,7 +1721,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6739552",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:17:48.397Z",
+      "checkedAt": "2026-12-01T00:20:18.474Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1730,7 +1730,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6860608",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:17:54.934Z",
+      "checkedAt": "2026-12-01T00:20:25.033Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1739,7 +1739,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7267429",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:18:01.460Z",
+      "checkedAt": "2026-12-01T00:20:31.567Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1748,7 +1748,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7228406",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:18:07.992Z",
+      "checkedAt": "2026-12-01T00:20:38.107Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1757,7 +1757,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7207269",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:18:14.524Z",
+      "checkedAt": "2026-12-01T00:20:44.647Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1766,7 +1766,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5254472",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:18:21.069Z",
+      "checkedAt": "2026-12-01T00:20:51.192Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1775,7 +1775,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7196191",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:18:27.606Z",
+      "checkedAt": "2026-12-01T00:20:57.742Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1784,7 +1784,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7441142",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:18:34.149Z",
+      "checkedAt": "2026-12-01T00:21:04.289Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1793,7 +1793,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6961081",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:18:40.682Z",
+      "checkedAt": "2026-12-01T00:21:10.903Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1802,7 +1802,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7276407",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:18:47.216Z",
+      "checkedAt": "2026-12-01T00:21:17.445Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1811,7 +1811,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6996185",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:18:53.754Z",
+      "checkedAt": "2026-12-01T00:21:23.980Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1820,7 +1820,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7253594",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:19:00.318Z",
+      "checkedAt": "2026-12-01T00:21:30.517Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1829,7 +1829,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7266615",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:19:06.849Z",
+      "checkedAt": "2026-12-01T00:21:37.043Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1838,7 +1838,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7267219",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:19:13.385Z",
+      "checkedAt": "2026-12-01T00:21:43.594Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1847,7 +1847,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7174069",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:19:19.919Z",
+      "checkedAt": "2026-12-01T00:21:50.181Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1856,7 +1856,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7326180",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:19:26.445Z",
+      "checkedAt": "2026-12-01T00:21:56.773Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1865,7 +1865,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6996184",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:19:32.970Z",
+      "checkedAt": "2026-12-01T00:22:03.376Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1874,7 +1874,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7436206",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:19:39.502Z",
+      "checkedAt": "2026-12-01T00:22:09.921Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1883,7 +1883,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6787456",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:19:46.041Z",
+      "checkedAt": "2026-12-01T00:22:16.539Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1892,7 +1892,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6604586",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:19:52.579Z",
+      "checkedAt": "2026-12-01T00:22:23.118Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1901,7 +1901,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6259127",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:19:59.117Z",
+      "checkedAt": "2026-12-01T00:22:29.753Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1910,7 +1910,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5290315",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:20:05.680Z",
+      "checkedAt": "2026-12-01T00:22:36.287Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1919,7 +1919,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7553259",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:20:12.218Z",
+      "checkedAt": "2026-12-01T00:22:42.822Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1928,7 +1928,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7068304",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:20:18.759Z",
+      "checkedAt": "2026-12-01T00:22:49.370Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1937,7 +1937,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6305297",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:20:25.295Z",
+      "checkedAt": "2026-12-01T00:22:55.961Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1946,7 +1946,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6595819",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:20:31.877Z",
+      "checkedAt": "2026-12-01T00:23:02.495Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1955,7 +1955,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6661183",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:20:38.505Z",
+      "checkedAt": "2026-12-01T00:23:09.059Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1964,7 +1964,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7472387",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:20:45.032Z",
+      "checkedAt": "2026-12-01T00:23:15.588Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1973,7 +1973,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5162178",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:20:51.571Z",
+      "checkedAt": "2026-12-01T00:23:22.133Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1982,7 +1982,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6704384",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:20:58.100Z",
+      "checkedAt": "2026-12-01T00:23:28.662Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -1991,7 +1991,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6450041",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:21:04.638Z",
+      "checkedAt": "2026-12-01T00:23:35.192Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2000,7 +2000,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7271990",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:21:11.256Z",
+      "checkedAt": "2026-12-01T00:23:41.783Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2009,7 +2009,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7290689",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:21:17.791Z",
+      "checkedAt": "2026-12-01T00:23:48.340Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2018,7 +2018,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7020728",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:21:24.326Z",
+      "checkedAt": "2026-12-01T00:23:54.877Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2027,7 +2027,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7298374",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:21:30.859Z",
+      "checkedAt": "2026-12-01T00:24:01.407Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2036,7 +2036,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7290481",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:21:37.387Z",
+      "checkedAt": "2026-12-01T00:24:07.948Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2045,7 +2045,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4350936",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:21:43.921Z",
+      "checkedAt": "2026-12-01T00:24:14.528Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2054,7 +2054,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5437429",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:21:50.455Z",
+      "checkedAt": "2026-12-01T00:24:21.066Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2063,7 +2063,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7634822",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:21:57.004Z",
+      "checkedAt": "2026-12-01T00:24:27.603Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2072,7 +2072,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7634999",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:22:03.537Z",
+      "checkedAt": "2026-12-01T00:24:34.150Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2081,7 +2081,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6840451",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:22:10.066Z",
+      "checkedAt": "2026-12-01T00:24:40.678Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2090,7 +2090,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3097185",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:22:16.607Z",
+      "checkedAt": "2026-12-01T00:24:47.223Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2099,7 +2099,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4316587",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:22:23.141Z",
+      "checkedAt": "2026-12-01T00:24:53.767Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2108,7 +2108,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6820201",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:22:29.676Z",
+      "checkedAt": "2026-12-01T00:25:00.307Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2117,7 +2117,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5571044",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:22:36.214Z",
+      "checkedAt": "2026-12-01T00:25:06.847Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2126,7 +2126,7 @@
       "source": "musinsa",
       "url": "https://matinkim.com/product/detail.html?cate_no=27&display_group=1&product_no=9813",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:22:42.754Z",
+      "checkedAt": "2026-12-01T00:25:13.388Z",
       "amount": null,
       "status": "unavailable",
       "reason": "unsupported_source"
@@ -2135,7 +2135,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4316587",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:22:49.270Z",
+      "checkedAt": "2026-12-01T00:25:19.898Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2144,7 +2144,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7541565",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:22:55.903Z",
+      "checkedAt": "2026-12-01T00:25:26.498Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2153,7 +2153,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7541646",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:23:02.444Z",
+      "checkedAt": "2026-12-01T00:25:33.034Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2162,7 +2162,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7103168",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:23:08.989Z",
+      "checkedAt": "2026-12-01T00:25:39.575Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2171,7 +2171,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5915918",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:23:15.527Z",
+      "checkedAt": "2026-12-01T00:25:46.126Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2180,7 +2180,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7585451",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:23:22.065Z",
+      "checkedAt": "2026-12-01T00:25:52.666Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2189,7 +2189,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6170001",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:23:28.668Z",
+      "checkedAt": "2026-12-01T00:25:59.230Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2198,7 +2198,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7002740",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:23:35.222Z",
+      "checkedAt": "2026-12-01T00:26:05.773Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2207,7 +2207,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5879557",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:23:41.759Z",
+      "checkedAt": "2026-12-01T00:26:12.333Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2216,7 +2216,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6070084",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:23:48.303Z",
+      "checkedAt": "2026-12-01T00:26:18.858Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2225,7 +2225,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7037002",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:23:54.849Z",
+      "checkedAt": "2026-12-01T00:26:25.402Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2234,7 +2234,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7158383",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:24:01.389Z",
+      "checkedAt": "2026-12-01T00:26:31.967Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2243,7 +2243,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6788300",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:24:07.915Z",
+      "checkedAt": "2026-12-01T00:26:38.501Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2252,7 +2252,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5336216",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:24:14.452Z",
+      "checkedAt": "2026-12-01T00:26:45.038Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2261,7 +2261,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6551768",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:24:21.272Z",
+      "checkedAt": "2026-12-01T00:26:51.614Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2270,7 +2270,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6574239",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:24:27.809Z",
+      "checkedAt": "2026-12-01T00:26:58.174Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2279,7 +2279,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7447888",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:24:34.401Z",
+      "checkedAt": "2026-12-01T00:27:04.724Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2288,7 +2288,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5791248",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:24:40.949Z",
+      "checkedAt": "2026-12-01T00:27:11.278Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2297,7 +2297,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7022455",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:24:47.487Z",
+      "checkedAt": "2026-12-01T00:27:17.818Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2306,7 +2306,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7291089",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:24:54.012Z",
+      "checkedAt": "2026-12-01T00:27:24.359Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2315,7 +2315,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6850944",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:25:00.553Z",
+      "checkedAt": "2026-12-01T00:27:30.899Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2324,7 +2324,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4888077",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:25:07.099Z",
+      "checkedAt": "2026-12-01T00:27:37.428Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2333,7 +2333,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6478531",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:25:13.643Z",
+      "checkedAt": "2026-12-01T00:27:43.975Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2342,7 +2342,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6999870",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:25:20.453Z",
+      "checkedAt": "2026-12-01T00:27:50.511Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2351,7 +2351,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7427598",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:25:26.988Z",
+      "checkedAt": "2026-12-01T00:27:57.113Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2360,7 +2360,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7468692",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:25:33.524Z",
+      "checkedAt": "2026-12-01T00:28:03.661Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2369,7 +2369,7 @@
       "source": "musinsa",
       "url": "https://www.mlb-korea.com/product-detail/3ABNB1166-07LBL",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:25:40.052Z",
+      "checkedAt": "2026-12-01T00:28:10.217Z",
       "amount": null,
       "status": "unavailable",
       "reason": "unsupported_source"
@@ -2378,7 +2378,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6706725",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:25:46.556Z",
+      "checkedAt": "2026-12-01T00:28:16.725Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2387,7 +2387,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7377635",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:25:53.091Z",
+      "checkedAt": "2026-12-01T00:28:23.259Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2396,7 +2396,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7542734",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:25:59.632Z",
+      "checkedAt": "2026-12-01T00:28:29.912Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2405,7 +2405,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/2792372",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:26:06.169Z",
+      "checkedAt": "2026-12-01T00:28:36.442Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2414,7 +2414,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7051965",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:26:12.712Z",
+      "checkedAt": "2026-12-01T00:28:42.977Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2423,7 +2423,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3730723",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:26:19.289Z",
+      "checkedAt": "2026-12-01T00:28:49.508Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2432,7 +2432,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5894434",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:26:25.828Z",
+      "checkedAt": "2026-12-01T00:28:56.053Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2441,7 +2441,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/1417691",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:26:32.361Z",
+      "checkedAt": "2026-12-01T00:29:02.592Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2450,7 +2450,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6450018",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:26:38.898Z",
+      "checkedAt": "2026-12-01T00:29:09.136Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2459,7 +2459,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7298374",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:26:45.431Z",
+      "checkedAt": "2026-12-01T00:29:15.681Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2468,7 +2468,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7542730",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:26:51.998Z",
+      "checkedAt": "2026-12-01T00:29:22.221Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2477,7 +2477,7 @@
       "source": "musinsa",
       "url": "https://www.lotteon.com/p/product/LE1222338090",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:26:58.530Z",
+      "checkedAt": "2026-12-01T00:29:28.765Z",
       "amount": null,
       "status": "unavailable",
       "reason": "unsupported_source"
@@ -2486,7 +2486,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/2792372",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:27:05.034Z",
+      "checkedAt": "2026-12-01T00:29:35.265Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2495,7 +2495,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7051965",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:27:11.570Z",
+      "checkedAt": "2026-12-01T00:29:41.795Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2504,7 +2504,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6450018",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:27:18.113Z",
+      "checkedAt": "2026-12-01T00:29:48.331Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2513,7 +2513,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7298374",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:27:24.641Z",
+      "checkedAt": "2026-12-01T00:29:54.995Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2522,7 +2522,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3595705",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:27:31.187Z",
+      "checkedAt": "2026-12-01T00:30:01.535Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2531,7 +2531,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7447888",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:27:37.721Z",
+      "checkedAt": "2026-12-01T00:30:08.067Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2540,7 +2540,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7466848",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:27:44.260Z",
+      "checkedAt": "2026-12-01T00:30:14.917Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2549,7 +2549,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3449637",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:27:50.787Z",
+      "checkedAt": "2026-12-01T00:30:21.462Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2558,7 +2558,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5237155",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:27:57.326Z",
+      "checkedAt": "2026-12-01T00:30:28.042Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2567,7 +2567,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6779246",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:28:03.940Z",
+      "checkedAt": "2026-12-01T00:30:34.582Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2576,7 +2576,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3449927",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:28:10.480Z",
+      "checkedAt": "2026-12-01T00:30:41.118Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2585,7 +2585,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/content/cms/12035",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:28:17.020Z",
+      "checkedAt": "2026-12-01T00:30:47.696Z",
       "amount": null,
       "status": "unavailable",
       "reason": "unsupported_source"
@@ -2594,7 +2594,7 @@
       "source": "musinsa",
       "url": "https://lfcorp.cafe24.com/product/detail.html?cate_no=919&display_group=1&product_no=9635",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:28:23.534Z",
+      "checkedAt": "2026-12-01T00:30:54.210Z",
       "amount": null,
       "status": "unavailable",
       "reason": "unsupported_source"
@@ -2603,7 +2603,7 @@
       "source": "musinsa",
       "url": "https://dunststudio.com/product/detail.html?cate_no=940&display_group=1&product_no=9606",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:28:30.037Z",
+      "checkedAt": "2026-12-01T00:31:00.723Z",
       "amount": null,
       "status": "unavailable",
       "reason": "unsupported_source"
@@ -2612,7 +2612,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3455332",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:28:36.549Z",
+      "checkedAt": "2026-12-01T00:31:07.230Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2621,7 +2621,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6255946",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:28:43.088Z",
+      "checkedAt": "2026-12-01T00:31:13.772Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2630,7 +2630,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7479145",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:28:49.630Z",
+      "checkedAt": "2026-12-01T00:31:20.322Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2639,7 +2639,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4414774",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:28:56.171Z",
+      "checkedAt": "2026-12-01T00:31:26.871Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2648,7 +2648,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4292821",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:29:02.707Z",
+      "checkedAt": "2026-12-01T00:31:33.409Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2657,7 +2657,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/1357771",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:29:09.249Z",
+      "checkedAt": "2026-12-01T00:31:39.943Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2666,7 +2666,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/1635193",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:29:15.780Z",
+      "checkedAt": "2026-12-01T00:31:46.486Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2675,7 +2675,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/4642929",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:29:22.309Z",
+      "checkedAt": "2026-12-01T00:31:53.022Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2684,7 +2684,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/2117249",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:29:28.838Z",
+      "checkedAt": "2026-12-01T00:31:59.555Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2693,7 +2693,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3017392",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:29:35.377Z",
+      "checkedAt": "2026-12-01T00:32:06.085Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2702,7 +2702,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/5629616",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:29:41.914Z",
+      "checkedAt": "2026-12-01T00:32:12.628Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2711,7 +2711,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/1595551",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:29:48.458Z",
+      "checkedAt": "2026-12-01T00:32:19.165Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2720,7 +2720,88 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6655758",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:29:54.995Z",
+      "checkedAt": "2026-12-01T00:32:25.711Z",
+      "amount": null,
+      "status": "unavailable",
+      "reason": "source_http_403"
+    },
+    "046:ep046-6704410": {
+      "source": "musinsa",
+      "url": "https://www.musinsa.com/products/6704410",
+      "currency": "KRW",
+      "checkedAt": "2026-12-01T00:32:32.251Z",
+      "amount": null,
+      "status": "unavailable",
+      "reason": "source_http_403"
+    },
+    "046:ep046-5437433": {
+      "source": "musinsa",
+      "url": "https://www.musinsa.com/products/5437433",
+      "currency": "KRW",
+      "checkedAt": "2026-12-01T00:32:38.783Z",
+      "amount": null,
+      "status": "unavailable",
+      "reason": "source_http_403"
+    },
+    "046:ep046-602799": {
+      "source": "musinsa",
+      "url": "https://www.musinsa.com/products/602799",
+      "currency": "KRW",
+      "checkedAt": "2026-12-01T00:32:45.405Z",
+      "amount": null,
+      "status": "unavailable",
+      "reason": "source_http_403"
+    },
+    "046:ep046-4677983": {
+      "source": "musinsa",
+      "url": "https://www.musinsa.com/products/4677983",
+      "currency": "KRW",
+      "checkedAt": "2026-12-01T00:32:51.944Z",
+      "amount": null,
+      "status": "unavailable",
+      "reason": "source_http_403"
+    },
+    "046:ep046-5466463": {
+      "source": "musinsa",
+      "url": "https://www.musinsa.com/products/5466463",
+      "currency": "KRW",
+      "checkedAt": "2026-12-01T00:32:58.485Z",
+      "amount": null,
+      "status": "unavailable",
+      "reason": "source_http_403"
+    },
+    "046:ep046-5325425": {
+      "source": "musinsa",
+      "url": "https://www.musinsa.com/products/5325425",
+      "currency": "KRW",
+      "checkedAt": "2026-12-01T00:33:05.023Z",
+      "amount": null,
+      "status": "unavailable",
+      "reason": "source_http_403"
+    },
+    "046:ep046-7567476": {
+      "source": "musinsa",
+      "url": "https://www.musinsa.com/products/7567476",
+      "currency": "KRW",
+      "checkedAt": "2026-12-01T00:33:11.563Z",
+      "amount": null,
+      "status": "unavailable",
+      "reason": "source_http_403"
+    },
+    "046:ep046-3676074": {
+      "source": "musinsa",
+      "url": "https://www.musinsa.com/products/3676074",
+      "currency": "KRW",
+      "checkedAt": "2026-12-01T00:33:18.159Z",
+      "amount": null,
+      "status": "unavailable",
+      "reason": "source_http_403"
+    },
+    "046:ep046-1581262": {
+      "source": "musinsa",
+      "url": "https://www.musinsa.com/products/1581262",
+      "currency": "KRW",
+      "checkedAt": "2026-12-01T00:33:24.690Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2729,7 +2810,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7109400",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:30:01.556Z",
+      "checkedAt": "2026-12-01T00:33:31.246Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2738,7 +2819,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/2430278",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:30:08.097Z",
+      "checkedAt": "2026-12-01T00:33:37.811Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2747,7 +2828,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6218533",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:30:14.638Z",
+      "checkedAt": "2026-12-01T00:33:44.369Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2756,7 +2837,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/2093494",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:30:21.172Z",
+      "checkedAt": "2026-12-01T00:33:50.899Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2765,7 +2846,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7155954",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:30:27.705Z",
+      "checkedAt": "2026-12-01T00:33:57.446Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2774,7 +2855,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6218591",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:30:34.238Z",
+      "checkedAt": "2026-12-01T00:34:03.997Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2783,7 +2864,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6716192",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:30:40.776Z",
+      "checkedAt": "2026-12-01T00:34:10.792Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2792,7 +2873,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/6996189",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:30:47.328Z",
+      "checkedAt": "2026-12-01T00:34:17.321Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2801,7 +2882,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/7308882",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:30:53.866Z",
+      "checkedAt": "2026-12-01T00:34:23.847Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
@@ -2810,7 +2891,7 @@
       "source": "musinsa",
       "url": "https://www.musinsa.com/products/3758437",
       "currency": "KRW",
-      "checkedAt": "2026-11-30T00:31:00.415Z",
+      "checkedAt": "2026-12-01T00:34:30.467Z",
       "amount": null,
       "status": "unavailable",
       "reason": "source_http_403"
