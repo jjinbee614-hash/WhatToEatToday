@@ -41,6 +41,10 @@
   ],
   "rewrites": [
     {
+      "source": "/lookmood/looks/047",
+      "destination": "/lookmood/looks/047/index.html"
+    },
+    {
       "source": "/lookmood/looks/mujinjang-reversible",
       "destination": "/lookmood/looks/mujinjang-reversible/index.html"
     },
