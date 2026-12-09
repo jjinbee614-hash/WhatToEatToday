@@ -41,6 +41,10 @@
   ],
   "rewrites": [
     {
+      "source": "/lookmood/looks/049",
+      "destination": "/lookmood/looks/049/index.html"
+    },
+    {
       "source": "/lookmood/beauty/awards-2026",
       "destination": "/lookmood/beauty/awards-2026/index.html"
     },
