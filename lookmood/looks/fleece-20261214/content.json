@@ -1,0 +1,100 @@
+{
+  "look": {
+    "id": "fleece-20261214",
+    "title": "브라운 플리스 겨울 데일리룩",
+    "description": "브라운 플리스와 블루 이너로 완성한 겨울 레이어드 코디",
+    "youtubeVideoId": "CEJA7MJE0fM"
+  },
+  "socials": {
+    "YouTube": "https://www.youtube.com/channel/UC622uL6TUcK96tF197ibAGw",
+    "Instagram": "https://www.instagram.com/look_m00d_/",
+    "TikTok": "https://www.tiktok.com/@look_mood_/"
+  },
+  "products": [
+    {
+      "id": "fleece-6330403",
+      "name": "무신사 스탠다드 우먼 텐셀 슬림 터틀넥 티셔츠 · 틸 블루",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "note": "이너",
+      "url": "https://www.musinsa.com/products/6330403",
+      "image": "/lookmood/assets/fleece-product-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "fleece-6661183",
+      "name": "무신사 스탠다드 우먼 그리드 폴라 플리스 바라클라바 후디드 집업 · 머드 그레이",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "note": "중간 레이어",
+      "url": "https://www.musinsa.com/products/6661183",
+      "image": "https://image.msscdn.net/images/goods_img/20260612/6661183/6661183_17889222379910_500.jpg",
+      "relation": "reference",
+      "published": true,
+      "musinsaCuratorUrl": "https://www.musinsa.com/curator/goods/a3DHEkfY",
+      "musinsaCuratorVerified": true,
+      "coupangSearchUrl": "https://link.coupang.com/a/ixgnkKlMsK",
+      "coupangSearchKeyword": "무신사 스탠다드 우먼 [시티 레저] 우먼즈 그리드 폴라 플리스 바라클라바 후디드 집업 [머드 그레이]"
+    },
+    {
+      "id": "fleece-6595801",
+      "name": "무신사 스탠다드 우먼 폴라 플리스 하이넥 재킷 · 브라운",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "note": "아우터",
+      "url": "https://www.musinsa.com/products/6595801",
+      "image": "/lookmood/assets/fleece-product-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "fleece-5195016",
+      "name": "무신사 스탠다드 우먼 에센셜 라운드넥 니트 · 미디엄 그레이",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "note": "허리에 묶은 니트",
+      "url": "https://www.musinsa.com/products/5195016",
+      "image": "/lookmood/assets/fleece-product-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "fleece-6987766",
+      "name": "무신사 스탠다드 우먼 기모 커브드 스웨트 팬츠 · 블랙",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "note": "하의",
+      "url": "https://www.musinsa.com/products/6987766",
+      "image": "/lookmood/assets/fleece-product-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "fleece-7232256",
+      "name": "이로시 이로아 IR Classic Big Bag · Floral",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "note": "가방",
+      "url": "https://www.musinsa.com/products/7232256",
+      "image": "https://image.msscdn.net/images/goods_img/20260902/7232256/7232256_17886839858720_500.jpg",
+      "relation": "reference",
+      "published": true,
+      "musinsaCuratorUrl": "https://www.musinsa.com/curator/goods/645Zf8IN",
+      "musinsaCuratorVerified": true,
+      "coupangSearchUrl": "https://link.coupang.com/a/hZwEF136dM",
+      "coupangSearchKeyword": "이로시 이로아 IR Classic Big Bag"
+    },
+    {
+      "id": "fleece-5608282",
+      "name": "푸마 터프 테라 SD · 초콜렛 / 406792-02",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "note": "신발",
+      "url": "https://www.musinsa.com/products/5608282",
+      "image": "/lookmood/assets/fleece-product-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    }
+  ]
+}
