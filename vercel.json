@@ -41,6 +41,14 @@
   ],
   "rewrites": [
     {
+        "source": "/babylife",
+      "destination": "https://ciphernovaeth-eng.github.io/Yukasalim/index.html"
+    },
+    {
+      "source": "/babylife/:path*",
+      "destination": "https://ciphernovaeth-eng.github.io/Yukasalim/:path*"
+    },
+    {
       "source": "/lookmood/looks/051",
       "destination": "/lookmood/looks/051/index.html"
     },
