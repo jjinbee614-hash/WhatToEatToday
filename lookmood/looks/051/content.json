@@ -1,0 +1,85 @@
+{
+  "look": {
+    "id": "051",
+    "title": "니트와 코트로 완성한 겨울 데일리룩",
+    "description": "미디엄 그레이 코트와 니트, 데님으로 완성한 겨울 데일리룩",
+    "youtubeVideoId": "kc8XvI8QLO0"
+  },
+  "socials": {
+    "YouTube": "https://www.youtube.com/channel/UC622uL6TUcK96tF197ibAGw",
+    "Instagram": "https://www.instagram.com/look_m00d_/",
+    "TikTok": "https://www.tiktok.com/@look_mood_/"
+  },
+  "products": [
+    {
+      "id": "ep051-6654849",
+      "name": "무신사 스탠다드 우먼 후디드 더블 하프 코트 · 미디엄 그레이",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/6654849",
+      "image": "/lookmood/assets/ep051-6654849.jpg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep051-6341380",
+      "name": "무신사 스탠다드 우먼 에센셜 헨리 넥 니트 · 미디엄 그레이",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/6341380",
+      "image": "/lookmood/assets/ep051-6341380.jpg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep051-6450039",
+      "name": "무신사 스탠다드 우먼 에센셜 커브드 데님 팬츠 · 러스티 블루",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/6450039",
+      "image": "/lookmood/assets/ep051-6450039.jpg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep051-5207498",
+      "name": "리끌로우 RC NOAH 블루라이트 안경 · 블랙",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/5207498",
+      "image": "/lookmood/assets/ep051-5207498.jpg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep051-5894142",
+      "name": "애즈온 DAY DUAL BAG · 블랙",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/5894142",
+      "image": "/lookmood/assets/ep051-5894142.jpg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep051-5929901",
+      "name": "헨리코튼 악세서리 여성 더블버튼 가죽장갑 OGHCG10003",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/5929901",
+      "image": "/lookmood/assets/ep051-5929901.jpg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep051-6033147",
+      "name": "오소이 ANDY WEDGE · BOX BLACK",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/6033147",
+      "image": "/lookmood/assets/ep051-6033147.jpg",
+      "relation": "reference",
+      "published": true
+    }
+  ]
+}
