@@ -41,7 +41,11 @@
   ],
   "rewrites": [
     {
-        "source": "/babylife",
+      "source": "/lookmood/looks/preppy-20261218",
+      "destination": "/lookmood/looks/preppy-20261218/index.html"
+    },
+    {
+      "source": "/babylife",
       "destination": "https://ciphernovaeth-eng.github.io/Yukasalim/index.html"
     },
     {
