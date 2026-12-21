@@ -19,7 +19,9 @@
       "url": "https://www.musinsa.com/products/3567006",
       "image": "/lookmood/assets/product-image-unavailable.svg",
       "relation": "reference",
-      "published": true
+      "published": true,
+      "musinsaCuratorUrl": "https://www.musinsa.com/curator/goods/ej7XVHcl",
+      "musinsaCuratorVerified": true
     },
     {
       "id": "ep053-7769007",
@@ -39,7 +41,9 @@
       "url": "https://www.musinsa.com/products/6054648",
       "image": "/lookmood/assets/product-image-unavailable.svg",
       "relation": "reference",
-      "published": true
+      "published": true,
+      "musinsaCuratorUrl": "https://www.musinsa.com/curator/goods/EtPpLW23",
+      "musinsaCuratorVerified": true
     },
     {
       "id": "ep053-7353799",
@@ -49,7 +53,9 @@
       "url": "https://www.musinsa.com/products/7353799",
       "image": "/lookmood/assets/product-image-unavailable.svg",
       "relation": "reference",
-      "published": true
+      "published": true,
+      "musinsaCuratorUrl": "https://www.musinsa.com/curator/goods/Lqb9k7uo",
+      "musinsaCuratorVerified": true
     },
     {
       "id": "ep053-3907184",
