@@ -1,0 +1,75 @@
+{
+  "look": {
+    "id": "055",
+    "title": "몰또 명동에서 만난 겨울 데이트룩",
+    "description": "퍼 재킷과 새틴 스커트로 완성한 겨울 코디",
+    "youtubeVideoId": "CSQswhm2VF4"
+  },
+  "socials": {
+    "YouTube": "https://www.youtube.com/channel/UC622uL6TUcK96tF197ibAGw",
+    "Instagram": "https://www.instagram.com/look_m00d_/",
+    "TikTok": "https://www.tiktok.com/@look_mood_/"
+  },
+  "products": [
+    {
+      "id": "ep055-7473887",
+      "name": "로라로라 BAMBI FUR JACKET · P/BEIGE",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/7473887",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep055-7395441",
+      "name": "로라로라 DEEP V NECK KNIT SET · 브라운",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/7395441",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep055-7618356",
+      "name": "로우클래식 PEACHED SATIN MIDI SKIRT · 플럼 브라운",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/7618356",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep055-4554479",
+      "name": "아이헤이트먼데이 플라워 자카드 레이스 스타킹 · 브라운",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/4554479",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep055-5284948",
+      "name": "스퀘어라인 Nexie 넥시 · 블랙",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/5284948",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep055-5323773",
+      "name": "사뿐 드메린 버클 스트랩 롱부츠 3.5cm",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/5323773",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    }
+  ]
+}
