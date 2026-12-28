@@ -1,0 +1,85 @@
+{
+  "look": {
+    "id": "057",
+    "title": "합정에서 만난 포근한 겨울 퍼룩",
+    "description": "퍼 재킷과 데님으로 완성한 겨울 데일리룩",
+    "youtubeVideoId": "mJHYu1xU8L4"
+  },
+  "socials": {
+    "YouTube": "https://www.youtube.com/channel/UC622uL6TUcK96tF197ibAGw",
+    "Instagram": "https://www.instagram.com/look_m00d_/",
+    "TikTok": "https://www.tiktok.com/@look_mood_/"
+  },
+  "products": [
+    {
+      "id": "ep057-7665743",
+      "name": "미쏘 버클 하이넥 페이크퍼 코트",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/7665743",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep057-6355250",
+      "name": "프로젝트 웨이브 Awesome Satin Lace Top",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/6355250",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep057-7788164",
+      "name": "미쏘 캐시미어블렌드 브이넥 니트",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/7788164",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep057-2247768",
+      "name": "사르토르 리사르투스 윌리 터치 가죽장갑",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/2247768",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep057-7788122",
+      "name": "미쏘 기모 세미와이드핏 데님",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/7788122",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep057-7412802",
+      "name": "미쏘 라운드 빅 호보백",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/7412802",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep057-5834464",
+      "name": "블랙 퍼플 크리즈 와이드 부츠",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/5834464",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    }
+  ]
+}
