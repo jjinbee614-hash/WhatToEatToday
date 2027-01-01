@@ -1,0 +1,65 @@
+{
+  "look": {
+    "id": "059",
+    "title": "블랙 무스탕과 체크 스커트 겨울 코디",
+    "description": "블랙 무스탕과 그레이 부츠로 완성한 겨울 룩",
+    "youtubeVideoId": "r5AFhGLw-hU"
+  },
+  "socials": {
+    "YouTube": "https://www.youtube.com/channel/UC622uL6TUcK96tF197ibAGw",
+    "Instagram": "https://www.instagram.com/look_m00d_/",
+    "TikTok": "https://www.tiktok.com/@look_mood_/"
+  },
+  "products": [
+    {
+      "id": "ep059-7640561",
+      "name": "플레이스 스튜디오 에센셜 하이넥 오버핏 소프트 퍼 투웨이 레더 무스탕",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/7640561",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep059-7336115",
+      "name": "일리고 퓨어 보우 가디건 탑 차콜",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/7336115",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep059-4732858",
+      "name": "미세키서울 Pocket layered check skirt BLACK",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/4732858",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep059-6426196",
+      "name": "미세키서울 Pleats belted big bag and wallet GREY",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/6426196",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    },
+    {
+      "id": "ep059-5884827",
+      "name": "네거티브쓰리 Knee-High Slouchy Long Boots Dusty Grey",
+      "brand": "",
+      "color": "판매처 옵션 확인",
+      "url": "https://www.musinsa.com/products/5884827",
+      "image": "/lookmood/assets/product-image-unavailable.svg",
+      "relation": "reference",
+      "published": true
+    }
+  ]
+}
